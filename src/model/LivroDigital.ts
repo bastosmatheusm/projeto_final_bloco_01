@@ -19,6 +19,40 @@ export class LivroDigital extends Livro{
 		this._tamanhoMB = tamanhoMB;
 		this._formato = formato;
 	}
+
+
+    /**
+     * Getter tamanhoMB
+     * @return {number}
+     */
+	public get tamanhoMB(): number {
+		return this._tamanhoMB;
+	}
+
+    /**
+     * Getter formato
+     * @return {string}
+     */
+	public get formato(): string {
+		return this._formato;
+	}
+
+    /**
+     * Setter tamanhoMB
+     * @param {number} value
+     */
+	public set tamanhoMB(value: number) {
+		this._tamanhoMB = value;
+	}
+
+    /**
+     * Setter formato
+     * @param {string} value
+     */
+	public set formato(value: string) {
+		this._formato = value;
+	}
+
     //Método visualizar sobrescrito
     public visualizar(): void {
         super.visualizar();

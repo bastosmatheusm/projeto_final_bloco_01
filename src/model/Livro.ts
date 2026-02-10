@@ -50,6 +50,9 @@ export abstract class Livro {
   public get anoPublicacao(): number {
     return this._anoPublicacao;
   }
+  public get tipo(): number {
+    return this._tipo;
+  }
   public get preco(): number {
     return this._preco;
   }
@@ -70,6 +73,9 @@ export abstract class Livro {
   }
   public set anoPublicacao(value: number) {
     this._anoPublicacao = value;
+  }
+  public set tipo(value: number) {
+    this._tipo = value;
   }
   public set preco(value: number) {
     this._preco = value;
